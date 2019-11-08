@@ -1,18 +1,20 @@
-# Suggestions
+Suggestions
 
-## Request
+Request
+
+- favorite places
+- showed places
+- preferences
+
+Response
+
+- 3 places
+
+Destination Details
+
+Request
 
 
 
-## Response
-
-
-
-# Destination Details
-
-## Request
-
-
-
-## Response
+Response
 
