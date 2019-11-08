@@ -1,23 +1,24 @@
-Suggestions
+# Suggestions
 
-Request
-
+## Request
 - favorite places
 - showed places
 - preferences
 
-Response
+
+## Response
 
 - 3 places
   - Name
   - Picture url
   - Score for different Parameters
 
-Destination Details
+# Destination Details
 
-Request
+## Request
 
 
 
-Response
+## Response
+
 
