@@ -9,6 +9,9 @@ Request
 Response
 
 - 3 places
+  - Name
+  - Picture url
+  - Score for different Parameters
 
 Destination Details
 
